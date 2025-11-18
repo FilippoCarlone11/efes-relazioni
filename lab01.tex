@@ -1,0 +1,64 @@
+\documentclass[12pt, a4paper, oneside]{article}
+
+\usepackage{graphicx}
+\usepackage{lipsum}
+\usepackage{listings}
+\usepackage[english]{babel}
+\usepackage[colorlinks = true, linkcolor = blue, urlcolor = red]{hyperref}
+\usepackage[margin=1.5cm]{geometry} % Imposta tutti i margini a 1.5cm
+
+\begin{document}
+  
+  \begin{titlepage}
+    
+    \vfill
+    \centering
+    \includegraphics[width=9cm]{logo_poli}
+    
+    \vspace{1cm}
+    {\LARGE Electronics for Embedded Systems
+ }
+    
+    \vspace{1cm}
+    {\LARGE \textbf{Laboratory report n°1}}
+    
+    \vspace{1cm}
+    {\LARGE Academic Year 25/26}
+    
+    \vspace{4cm}
+    {\large \textbf{Students} \\Gabriele Belli s308759\\}
+    \vspace{1cm}
+    
+  \end{titlepage}
+  \pagebreak
+  
+  
+  
+  \tableofcontents
+  \pagebreak
+
+
+
+\section{Introduction}
+The purpose of this first laboratory session was to become familiar with the FPGA development flow using Intel Quartus Prime, and to understand how different design constraints affect the synthesis and implementation of digital circuits. The lab had a strong practical focus: starting from a simple combinational block such as a two-input AND gate, we explored how pin assignments, timing constraints, and manual placement influence the final hardware implementation on the FPGA device. By observing these variations, the goal was not only to learn how to operate Quartus Prime, but also to gain insight into how the CAD tools optimize a design under different conditions.
+\\\\
+Another important aspect of the session was learning how to interpret the timing analysis results provided by Quartus. In particular, we examined how the worst-case propagation delay ($t_{pd}$) changes depending on the selected pins, the routing distance, and the internal placement of the logic element. This exercise served to highlight the role of interconnect delays, which often dominate the total path delay in modern FPGA architectures. We also studied how the Timing Analyzer reports success or violation of timing constraints, considering both the Slow and Fast device models.
+\subsection{Tools}
+The tools adopted to make this laboratory were the following:
+\begin{itemize}
+    \item Quartus Prime: an FPGA development tool made by intel
+    \item DE1-SoC: the FPGA board
+\end{itemize}
+
+\section{Practical Part}
+Now we describe in detail the projects made during this laboratory session
+\subsection{Project #1}
+    \subsubsection{Intro}
+    The first laboratory session focuses on introducing the fundamental workflow for digital design targeting FPGA devices. Through the implementation of a simple AND gate, the exercise aims to highlight the complete path from hardware description to physical realization on the chip. Although the circuit itself is elementary, it serves as an effective starting point to understand the core concepts of synthesis, simulation, timing behavior, and device configuration within a modern FPGA environment.
+    \\
+    This project provides an opportunity to observe how design constraints, pin assignments, and placement decisions influence the final hardware implementation and its timing characteristics. The AND gate therefore becomes a reference design through which the interaction between the HDL description and the FPGA architecture can be explored in a controlled and measurable way.
+    \\
+    Equally important is the development of a structured methodology for analyzing and interpreting the results produced by the CAD tools.
+
+
+\end{document}
